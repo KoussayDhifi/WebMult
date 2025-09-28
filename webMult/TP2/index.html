@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tp2</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" >
+       
+    </script>
+</head>
+<body onload="afficherTaches()">
+    
+    <input type="text" id="tache">
+    <input type="button" value="Ajouter" onclick="getTache()">
+    <button onclick="viderTaches()">Tout Supprimer</button>
+    <p id="terminee"></p> <p id="encours"></p>
+    <input type="text" id="recherche" onkeyup="rechercheTache()" placeholder="Rechercher une tâche...">
+    <ul id="tasklist">
+
+    </ul>
+    
+</body>
+</html>

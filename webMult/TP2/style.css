@@ -1,0 +1,89 @@
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+   
+    input[type="text"] {
+        padding: 10px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin-right: 10px;
+        outline: none;
+    }
+
+    input[type="text"]:focus {
+        border-color: #007bff;
+    }
+
+    input[type="button"], button {
+        padding: 10px 15px;
+        border: none;
+        background-color: #007bff;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        margin-right: 5px;
+    }
+
+    input[type="button"]:hover, button:hover {
+        background-color: #0056b3;
+    }
+
+
+    ul#tasklist {
+        list-style-type: none;
+        padding: 0;
+        margin-top: 20px;
+        width: 400px;
+    }
+
+    ul#tasklist li {
+        background-color: white;
+        margin-bottom: 10px;
+        padding: 10px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    ul#tasklist li span {
+        flex: 1;
+        margin-right: 10px;
+        word-break: break-word;
+    }
+
+
+    ul#tasklist li span.completed {
+        text-decoration: line-through;
+        color: gray;
+    }
+
+
+    #terminee, #encours {
+        font-weight: bold;
+        margin: 5px 0;
+        color: #333;
+    }
+
+
+    #recherche {
+        margin-top: 15px;
+        padding: 10px;
+        width: 250px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
